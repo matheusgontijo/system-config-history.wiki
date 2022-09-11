@@ -1,7 +1,5 @@
 ## What Shopware versions does this plugin support?
 
-Mostly 
-
 [Please see here.](https://github.com/matheusgontijo/system-config-history#-requirements)
 
 <br/>
