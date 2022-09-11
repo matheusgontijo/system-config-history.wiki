@@ -1,3 +1,11 @@
+## What Shopware versions does this plugin support?
+
+Mostly 
+
+[Please see here.](https://github.com/matheusgontijo/system-config-history#-requirements)
+
+<br/>
+
 ## Is this plugin free?
 
 Yes, this plugin is free. Use as many times as you want to.
